@@ -3,7 +3,7 @@ variable "ami" {
 }
 
 variable "instance_type" {
-  default = "t2.micro"
+  default = "t3micro"
 }
 
 variable "key_name" {
