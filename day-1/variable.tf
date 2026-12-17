@@ -1,9 +1,10 @@
+
 variable "ami" {
   default = "ami-038d9ed45b4acbc36"
 }
 
 variable "instance_type" {
-  default = "t3.icro"
+  default = "t3.micro"
 }
 
 variable "key_name" {
@@ -15,9 +16,9 @@ variable "sg" {
 }
 
 variable "volume_size" {
-    default = 8
-}    
+  default = 8
+}
 
 variable "volume_type" {
-    default = "gp3" 
- }
+  default = "gp3"
+}
